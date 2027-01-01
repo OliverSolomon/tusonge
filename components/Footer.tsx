@@ -13,6 +13,10 @@ export default function Footer() {
           <p className="mt-2 text-xs text-black/60 dark:text-white/60">
             Nairobi, Kenya
           </p>
+          <p className="mt-2 text-xs text-black/60 dark:text-white/60">
+            Prototype in development. Not for sale and not yet tested with
+            riders.
+          </p>
         </div>
         <div>
           <div className="font-medium">Quick Links</div>
@@ -30,6 +34,16 @@ export default function Footer() {
             <li>
               <Link className="hover:underline" href="/challenge">
                 Why It Matters
+              </Link>
+            </li>
+            <li>
+              <Link className="hover:underline" href="/technical-specs">
+                Design Targets
+              </Link>
+            </li>
+            <li>
+              <Link className="hover:underline" href="/impact">
+                Impact
               </Link>
             </li>
             <li>

@@ -17,39 +17,23 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Tusonge — Let's Move Forward",
   description:
-    "Empowering independence through innovative, sustainable wheelchair mobility solutions built for Kenya.",
+    "Tusonge is building a clip-on powered front wheel that turns a manual wheelchair into a powered one, designed in Nairobi for Kenyan roads.",
   metadataBase: new URL("https://tusonge.co.ke"),
-  alternates: {
-    canonical: "/",
-  },
+  // Each page sets its own canonical URL. A canonical set here would be
+  // inherited by every page and point them all at the home page.
   openGraph: {
     title: "Tusonge — Let's Move Forward",
     description:
-      "Transforming manual wheelchairs into powered mobility solutions across East Africa.",
-    url: "https://tusonge.co.ke/",
+      "A clip-on powered front wheel for manual wheelchairs, in development in Nairobi. Not for sale and not yet tested with riders.",
     siteName: "Tusonge",
     type: "website",
     locale: "en_KE",
-    images: [
-      {
-        url: "/sample-hero-oliver-tusonge.png",
-        width: 1200,
-        height: 630,
-        alt: "Tusonge — Breaking Barriers, Building Independence",
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Tusonge — Let's Move Forward",
     description:
-      "Transforming manual wheelchairs into powered mobility solutions across East Africa.",
-    images: [
-      {
-        url: "/sample-hero-oliver-tusonge.png",
-        alt: "Tusonge — Breaking Barriers, Building Independence",
-      },
-    ],
+      "A clip-on powered front wheel for manual wheelchairs, in development in Nairobi.",
   },
 };
 
