@@ -35,26 +35,31 @@ export default function Header() {
             Join Our Mission
           </Link>
         </nav>
-        <button aria-label="Open menu" className="md:hidden rounded p-2 border border-black/10 dark:border-white/15" onClick={() => setOpen((v) => !v)}>
+        <button
+          type="button"
+          aria-label={open ? "Close menu" : "Open menu"}
+          aria-expanded={open}
+          aria-controls="mobile-menu"
+          className="md:hidden rounded p-2 border border-black/10 dark:border-white/15"
+          onClick={() => setOpen((v) => !v)}
+        >
           <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
             <path fillRule="evenodd" d="M1.5 12a.5.5 0 0 1 0-1h13a.5.5 0 0 1 0 1h-13Zm0-4a.5.5 0 0 1 0-1h13a.5.5 0 0 1 0 1h-13Zm0-4a.5.5 0 0 1 0-1h13a.5.5 0 0 1 0 1h-13Z"/>
           </svg>
         </button>
       </div>
-      {open && (
-        <div className="md:hidden border-t border-black/10 dark:border-white/15">
-          <nav className="mx-auto max-w-7xl px-4 sm:px-6 py-3 grid grid-cols-2 gap-3" aria-label="Mobile">
-            {nav.map((n) => (
-              <Link key={n.href} href={n.href} className="text-sm hover:underline underline-offset-4 py-1">
-                {n.label}
-              </Link>
-            ))}
-            <Link href="/get-involved" className="col-span-2 inline-flex items-center justify-center rounded-md bg-foreground text-background px-3 py-2 text-sm font-medium hover:opacity-90">
-              Join Our Mission
+      <div id="mobile-menu" hidden={!open} className="md:hidden border-t border-black/10 dark:border-white/15">
+        <nav className="mx-auto max-w-7xl px-4 sm:px-6 py-3 grid grid-cols-2 gap-3" aria-label="Mobile">
+          {nav.map((n) => (
+            <Link key={n.href} href={n.href} onClick={() => setOpen(false)} className="text-sm hover:underline underline-offset-4 py-1">
+              {n.label}
             </Link>
-          </nav>
-        </div>
-      )}
+          ))}
+          <Link href="/get-involved" onClick={() => setOpen(false)} className="col-span-2 inline-flex items-center justify-center rounded-md bg-foreground text-background px-3 py-2 text-sm font-medium hover:opacity-90">
+            Join Our Mission
+          </Link>
+        </nav>
+      </div>
     </header>
   );
 }

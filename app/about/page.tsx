@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "About — Tusonge",
   description: "Our mission, values, and leadership — why Tusonge matters.",
+  alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {
@@ -18,9 +19,10 @@ export default function AboutPage() {
           Mission: We develop affordable, sustainable wheelchair mobility solutions through innovative engineering, community partnership, and environmental responsibility.
         </p>
         <ul className="list-disc pl-5 text-sm text-black/80 dark:text-white/80">
-          <li>Innovation: Engineering solutions that didn't exist before</li>
+          <li>Innovation: Engineering for Kenyan chairs and Kenyan roads</li>
           <li>Dignity: Respecting the autonomy and expertise of disabled communities</li>
-          <li>Sustainability: Building circular economy solutions from e-waste</li>
+          <li>Openness: Documenting the build in public, including what fails</li>
+          <li>Sustainability: Designing for repair and for responsible battery take-back</li>
           <li>Community: Co-creating with users, not for them</li>
           <li>Accessibility: Making independence affordable and available</li>
         </ul>
@@ -29,11 +31,11 @@ export default function AboutPage() {
       <section className="mt-10 space-y-3">
         <h2 className="text-xl font-medium">Why Tusonge Matters</h2>
         <p>
-          Current wheelchair attachments cost $6,626-$7,000 — inaccessible to most Kenyans and not designed for our terrain.
-          We manufacture locally, use recycled materials, and price for accessibility. Our $250–$400 target makes independence achievable.
+          Power add-ons already exist, but the best-known models are made abroad, cost from several hundred to several thousand US dollars by the time they reach Nairobi, and are rarely designed around the chairs and roads most Kenyans use.
+          We are designing one in Kenya, around measured Kenyan chairs, to be repaired with parts local workshops can get. We will publish a price only when the device is registered and ready to sell.
         </p>
         <p>
-          Beyond mobility, we address gender-based violence prevention, economic empowerment, environmental sustainability, and household energy access.
+          Mobility touches work and income, safety, the environment and household costs. We will measure these in our study rather than assume them.
         </p>
       </section>
 

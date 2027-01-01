@@ -4,6 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Contact — Tusonge",
   description: "How to reach Tusonge: email, locations, and social channels.",
+  alternates: { canonical: "/contact" },
 };
 
 export default function ContactPage() {
@@ -85,23 +86,8 @@ export default function ContactPage() {
               @TusongeKenya
             </Link>
           </li>
-          <li>
-            LinkedIn:{" "}
-            <Link className="hover:underline" href="#">
-              Tusonge Organization
-            </Link>
-          </li>
-          <li>
-            Facebook:{" "}
-            <Link className="hover:underline" href="#">
-              Tusonge Kenya
-            </Link>
-          </li>
-          <li>
-            Instagram:{" "}
-            <Link className="hover:underline" href="#">
-              @tusonge_kenya
-            </Link>
+          <li className="text-black/70 dark:text-white/70">
+            LinkedIn, Facebook and Instagram: coming soon
           </li>
         </ul>
       </section>
